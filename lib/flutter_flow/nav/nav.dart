@@ -92,8 +92,32 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
         FFRoute(
           name: HomepageWidget.routeName,
           path: HomepageWidget.routePath,
+          requireAuth: true,
           builder: (context, params) => HomepageWidget(),
-        )
+        ),
+        FFRoute(
+          name: RegistroWidget.routeName,
+          path: RegistroWidget.routePath,
+          builder: (context, params) => RegistroWidget(),
+        ),
+        FFRoute(
+          name: MantenimientoCategoriasWidget.routeName,
+          path: MantenimientoCategoriasWidget.routePath,
+          requireAuth: true,
+          builder: (context, params) => MantenimientoCategoriasWidget(),
+        ),
+        FFRoute(
+          name: MantenimientoProductosWidget.routeName,
+          path: MantenimientoProductosWidget.routePath,
+          requireAuth: true,
+          builder: (context, params) => MantenimientoProductosWidget(),
+        ),
+        FFRoute(
+          name: MantenimientoServiciosWidget.routeName,
+          path: MantenimientoServiciosWidget.routePath,
+          requireAuth: true,
+          builder: (context, params) => MantenimientoServiciosWidget(),
+        ),
       ].map((r) => r.toRoute(appStateNotifier)).toList(),
     );
 
